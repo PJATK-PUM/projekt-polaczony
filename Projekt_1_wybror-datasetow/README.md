@@ -4,7 +4,7 @@
 
 ### Zakres:
 
-* Wybór **wspólnej domeny** i **3 zbiorów** zgodnych z wymogami.
+* Wybór **wspólnej domeny** i **3 zbiorów** w jednej domenie.
 * Konfiguracja **Airflow** + repo GitHub — praca **indywidualna**; nazwa repo **musi zawierać Twój numer indeksu**, np. `PUM_Projekt_s12345`.
 * Rozwiązanie tego etapu na **dedykowanym branchu** `zajecia-1`.
 * **DAG #1 (ingest_eda_prep)** per zbiór:
