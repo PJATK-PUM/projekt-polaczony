@@ -22,8 +22,8 @@ Przykładowe osie tematyczne (może wybrać jedną z nich, ale zapropnować wła
 
 ## 🔧 Środowisko i repo (wymagane)
 
-- **Airflow 2.x** (Docker Compose / Astronomer / MWAA — dowolnie)
-- Python 3.10+; biblioteki: `pandas`, `scikit-learn`, `numpy`, `ydata-profiling`, `great-expectations`, `mlflow`, (dla obrazów: `torch` + `torchvision` lub `tensorflow`), (dla dużych: zależnie od wyboru, np. `dask`/`pyspark`/`datasets`)
+- **Airflow** (Docker Compose / Astronomer / MWAA — dowolnie)
+- Python 3.x; biblioteki: `pandas`, `scikit-learn`, `numpy`, `ydata-profiling`, `great-expectations`, `mlflow`, (dla obrazów: `torch` + `torchvision` lub `tensorflow`), (dla dużych: zależnie od wyboru, np. `dask`/`pyspark`/`datasets`)
 - **MLflow** do metryk/artefaktów
 - **Great Expectations** do Data Quality
 - Repozytorium **GitHub** — **jedno** na cały projekt (praca **indywidualna**); nazwa **musi zawierać Twój numer indeksu**, np. `PUM_Projekt_s12345` (obowiązkowo w repo: `README`, `/dags`, `/include/config`, `/src`, `/notebooks`, `/reports`, `/mlruns` (lub zewn. tracking))
