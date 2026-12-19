@@ -81,7 +81,7 @@ Przykładowa struktura:
     - tabular: imputacja, encode, scale; zapis „clean.parquet”
     - obrazy: weryfikacja metadanych, konsolidacja manifestu, podział train/val, proste augmentacje
     - duże: streaming/partycjonowanie, filtracja outliers, zapis do formatu kolumnowego (Parquet) lub shardów
-- Oddanie: link do brancha `zajecia-1` przez Teams (jako link); poprawki = nowy link; commits po terminie = oszustwo.
+- Oddanie: link do brancha `zajecia-1` przez Teams (jako link); poprawki = nowe przesłanie zadania; commits po terminie = oszustwo.
 
 ---
 
@@ -99,7 +99,7 @@ Przykładowa struktura:
   - jeśli LLM → klasyfikacja/fine-tuning adapterów (LoRA) na małym modelu,
   - jeśli audio/wideo → ekstrakcja cech (MFCC/CLIP embeddings) + klasyfikator.
 - **MLflow**: rejestr metryk i artefaktów; selekcja **TOP-3** po zadanej metryce (np. F1/ROC-AUC/MAP).
-- Oddanie: branch `zajecia-2`, link do brancha przez Teams (jako link); poprawki = nowy link; commits po terminie = oszustwo.
+- Oddanie: branch `zajecia-2`, link do brancha przez Teams (jako link); poprawki = nowe przesłanie zadania; commits po terminie = oszustwo.
 
 ---
 
@@ -122,7 +122,7 @@ Przykładowa struktura:
   - tabular → mini-batch (Dask),
   - LLM → adapter (LoRA) najpierw na A, potem krótkie dociągnięcie na B,
   - audio/wideo → najpierw embedding model + liniowy klasyfikator, potem doczytanie embeddingów z B i dalsze uczenie.
-- Oddanie: branch `zajecia-3`, link do brancha przez Teams (jako link); poprawki = nowy link; commits po terminie = oszustwo.
+- Oddanie: branch `zajecia-3`, link do brancha przez Teams (jako link); poprawki = nowe przesłanie zadania; commits po terminie = oszustwo.
 
 ---
 
@@ -142,5 +142,5 @@ Przykładowa struktura:
 - **Prezentacja 4 min (twarde ograniczenie)** – po 5:00 **niezaliczona**.
   - Zalecany format: 2 slajdy + live pokaz grafów MLflow lub widoku Airflow.
   - Mówimy o **wnioskach**, nie o slajdach.
-- Oddanie: link do brancha `zajecia-4` przez Teams (jako link); poprawki = nowy link; commits po terminie = oszustwo.
+- Oddanie: link do brancha `zajecia-4` przez Teams (jako link); poprawki = nowe przesłanie zadania; commits po terminie = oszustwo.
 

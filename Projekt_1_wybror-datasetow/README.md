@@ -52,5 +52,5 @@ ingest_eda_prep()
 
 1. `push` brancha `zajecia-1`.
 2. Przez **Teams** wyślij **link do brancha** (np. `…/tree/zajecia-1`) — **jako link**, nie plik tekstowy.
-3. Każda **poprawka** = **nowy link**.
+3. Każda **poprawka** = nowe przesłanie zadania.
 4. **Commity po ostatecznym terminie** = **oszustwo**.

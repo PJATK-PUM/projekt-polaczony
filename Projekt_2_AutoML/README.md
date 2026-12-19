@@ -41,5 +41,5 @@ automl_train()
 
 1. `push` brancha `zajecia-2`.
 2. Przez **Teams** wyślij **link do brancha** — **jako link**, nie plik tekstowy.
-3. Każda **poprawka** = **nowy link**.
+3. Każda **poprawka** = nowe przesłanie zadania.
 4. **Commity po ostatecznym terminie** = **oszustwo**.

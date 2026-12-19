@@ -27,7 +27,7 @@
 
 1. `push` brancha `zajecia-4`.
 2. Przez **Teams** wyślij **link do brancha** — **jako link**, nie plik tekstowy.
-3. Każda **poprawka** = **nowy link**.
+3. Każda **poprawka** = nowe przesłanie zadania.
 4. **Commity po ostatecznym terminie** = **oszustwo**.
 
 ---
@@ -110,7 +110,7 @@ def two_stage_training(XA, yA, XB, yB):
 * **Z3:** branch `zajecia-3` + działający DAG #3 + porównania bazowy vs dokształcony + `retraining_findings.md` + link w Teams
 * **Z4:** branch `zajecia-4` + raport końcowy + 4-min prezentacja (twardy limit) + link w Teams
 
-Repo: nazwa z numerem indeksu (`s…`). Poprawka = nowy link. Commity po terminie = oszustwo.
+Repo: nazwa z numerem indeksu (`s…`). Poprawka = nowe przesłanie zadania. Commity po terminie = oszustwo.
 
 ---
 
