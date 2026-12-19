@@ -14,7 +14,7 @@
   5. Co byśmy zrobili dalej (1–2 hipotezy)
 * **Prezentacja 4 min (twarde ograniczenie)** – po 5:00 **niezaliczona**.
 
-  * Zalecany format: 2 slajdy.
+  * Zalecany format: 2 slajdy - typu bisnes pitch.
   * Mówimy o **wnioskach**, nie o slajdach.
 
 ### „Checkpoint” po zajęciach 4:
