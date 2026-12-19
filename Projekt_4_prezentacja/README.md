@@ -15,7 +15,7 @@
 * **Prezentacja 4 min (twarde ograniczenie)** – po 5:00 **niezaliczona**.
 
   * Zalecany format: 2 slajdy - typu bisnes pitch.
-  * Mówimy o **wnioskach**, nie o slajdach.
+  * Mówimy o **wnioskach i wartości biznesowej**, nie o slajdach.
 
 ### „Checkpoint” po zajęciach 4:
 
