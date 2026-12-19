@@ -14,7 +14,7 @@
   5. Co byśmy zrobili dalej (1–2 hipotezy)
 * **Prezentacja 4 min (twarde ograniczenie)** – po 5:00 **niezaliczona**.
 
-  * Zalecany format: 2 slajdy + live pokaz grafów MLflow lub widoku Airflow.
+  * Zalecany format: 2 slajdy.
   * Mówimy o **wnioskach**, nie o slajdach.
 
 ### „Checkpoint” po zajęciach 4:
