@@ -4,24 +4,28 @@
 
 ### Wymogi:
 
-* **Automatyczny raport** (skrypt generujący Markdown/HTML z metryk MLflow + mini-wykresy), np. `python src/utils/make_report.py`.
-* Struktura raportu (1–2 strony):
-
+- **Automatyczny raport** (skrypt generujący Markdown/HTML z metryk MLflow + mini-wykresy), np. `python src/utils/make_report.py`.
+- Struktura raportu (1–2 strony):
   1. Problem i motyw danych (jedno zdanie)
   2. Skąd dane? Jak spełniają wymogi 3 zbiorów?
   3. Najlepsze 3 modele per zbiór (metryki, krótki komentarz)
   4. Efekt dokształcania (co się poprawiło, kiedy warto, koszty)
   5. Co byśmy zrobili dalej (1–2 hipotezy)
-* **Prezentacja 4 min (twarde ograniczenie)** – po 5:00 **niezaliczona**.
+- **Prezentacja 4 min (twarde ograniczenie)** – po 5:00 **niezaliczona**.
+  - Zalecany format: do 2 slajdy - typu bisnes pitch.
+  - Mówimy o **wnioskach i wartości biznesowej**, nie o slajdach.
+  - Na **początku zajęć** zbieram deklaracje, kto chce prezentować. **Spóźnienie wyklucza z prezentacji**.
+  - Prezentować można **tylko na swoich zajęciach**. Prezentacji **nie można odrabiać**.
 
-  * Zalecany format: do 2 slajdy - typu bisnes pitch.
-  * Mówimy o **wnioskach i wartości biznesowej**, nie o slajdach.
+
 
 ### „Checkpoint” po zajęciach 4:
 
-* Rozwiązanie na branchu **`zajecia-4`** w tym samym repo (nazwa z numerem indeksu `s…`).
-* Raport w `/reports` i w README (link).
-* Prezentacja przećwiczona (timer), fokus na **wnioski i decyzje**.
+- Rozwiązanie na branchu `zajecia-4` w tym samym repo (nazwa z numerem indeksu `s…`).
+- Raport w `/reports` i w README (link).
+- Prezentacja przećwiczona (timer), fokus na **wnioski i decyzje**.
+
+
 
 ### Oddanie
 
@@ -32,15 +36,19 @@
 
 ---
 
+
+
 # 🧠 Wymuszone samokształcenie (jak „podkręcić śrubę”)
 
-* **Konfiguracja-first:** wszystko sterowane plikami `*.yaml` (źródła, metryki, progi, hyperparam search space).
-* **Eksperymenty:** każdy model musi mieć **co najmniej 2 warianty** hiperparametrów, uzasadnionych w raporcie.
-* **Skalowanie:** w „dużych danych” student **musi** pokazać albo batching/partycjonowanie, albo wybór narzędzia (Dask/PySpark) z krótkim uzasadnieniem.
-* **Repro:** `make up && make flow` uruchamia cały pipeline (Makefile).
-* **Czystość repo:** PR-y, code review, `pre-commit` (flake8/black/isort).
+- **Konfiguracja-first:** wszystko sterowane plikami `*.yaml` (źródła, metryki, progi, hyperparam search space).
+- **Eksperymenty:** każdy model musi mieć **co najmniej 2 warianty** hiperparametrów, uzasadnionych w raporcie.
+- **Skalowanie:** w „dużych danych” student **musi** pokazać albo batching/partycjonowanie, albo wybór narzędzia (Dask/PySpark) z krótkim uzasadnieniem.
+- **Repro:** `make up && make flow` uruchamia cały pipeline (Makefile).
+- **Czystość repo:** PR-y, code review, `pre-commit` (flake8/black/isort).
 
 ---
+
+
 
 ## ✍️ Minimalne szkielety funkcji (do wklejenia do `src/…`)
 
@@ -103,19 +111,14 @@ def two_stage_training(XA, yA, XB, yB):
 
 ---
 
+
+
 ## ✅ Co dostarczają studenci po każdym etapie
 
-* **Z1:** branch `zajecia-1` + działający DAG #1 + raporty EDA + GE validation + opis domeny + link w Teams
-* **Z2:** branch `zajecia-2` + działający DAG #2 + MLflow (TOP-3 per zbiór) + `models_results.md` + link w Teams
-* **Z3:** branch `zajecia-3` + działający DAG #3 + porównania bazowy vs dokształcony + `retraining_findings.md` + link w Teams
-* **Z4:** branch `zajecia-4` + raport końcowy + 4-min prezentacja (twardy limit) + link w Teams
+- **Z1:** branch `zajecia-1` + działający DAG #1 + raporty EDA + GE validation + opis domeny + link w Teams
+- **Z2:** branch `zajecia-2` + działający DAG #2 + MLflow (TOP-3 per zbiór) + `models_results.md` + link w Teams
+- **Z3:** branch `zajecia-3` + działający DAG #3 + porównania bazowy vs dokształcony + `retraining_findings.md` + link w Teams
+- **Z4:** branch `zajecia-4` + raport końcowy + 4-min prezentacja (twardy limit) + link w Teams. Deklaracja prezentacji na początku zajęć; spóźnienie wyklucza z prezentacji. Prezentacja tylko na swoich zajęciach, bez odrabiania.
 
 Repo: nazwa z numerem indeksu (`s…`). Poprawka = **nowe przesłanie zadania**. Commity po terminie = oszustwo.
 
----
-
-Jeśli chcesz, mogę od razu:
-
-1. wygenerować **gotowe szkielety trzech DAG-ów** (do skopiowania do `/dags`),
-2. dorzucić **przykładowe `*.yaml`** (konfiguracje per zbiór),
-3. przygotować **checklistę prowadzącego** do szybkiego sprawdzania postępów.
