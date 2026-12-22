@@ -12,7 +12,7 @@
   4. Efekt dokształcania (co się poprawiło, kiedy warto, koszty)
   5. Co byśmy zrobili dalej (1–2 hipotezy)
 - **Prezentacja 4 min (twarde ograniczenie)** – po 5:00 **niezaliczona**.
-  - Zalecany format: do 2 slajdy - typu bisnes pitch.
+  - Zalecany format: do 2 slajdy - typu bisnes pitch. Prezentacja multimedialna nie jest wymagana — może być sama wypowiedź. Jeśli ktoś chce materiał multimedialny, to tylko **PDF**.
   - Mówimy o **wnioskach i wartości biznesowej**, nie o slajdach.
   - Na **początku zajęć** zbieram deklaracje, kto chce prezentować. **Spóźnienie wyklucza z prezentacji**.
   - Prezentować można **tylko na swoich zajęciach**. Prezentacji **nie można odrabiać**.
